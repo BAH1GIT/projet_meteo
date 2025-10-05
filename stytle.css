@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    box-sizing: border-box;
+    height: 100vh;
+}
+
+header {
+    width: 100%;
+    background: #0084ff;
+    color: #fff;
+}
+
+.navHau {
+    font-size: 1.2rem;
+}
+
+.navHau_g {
+    padding-right: 10%;
+    width: 60%;
+}
+
+.navHau_d {
+    padding-left: 10%;
+    width: 30%;
+}
+
+.flex {
+    display: flex;
+}
+
+.bet {
+    justify-content: space-between;
+}
+
+
+.p1 {
+    padding: 10px 30px;
+}
+
+.centre {
+    align-items: center;
+}
+
+.navbar {
+    font-size: 1rem;
+}
+
+.nav a {
+    color: #ffffffa0;
+    font-weight: 600;
+}
+
+.nav .active {
+    border-bottom: 4px solid orange;
+}
+
+.nav .active a {
+    color: #fff;
+}
+
+.nav li {
+    padding: 8px 30px;
+}
+
+.sun {
+    color: orange;
+    /* background: #878181; */
+}
+
+.w33 {
+    width: 33%;
+
+}
+
+.fle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.section {
+    height: 24%;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, .2);
+    line-height: 1;
+    margin-bottom: px;
+
+}
+
+.section h3 {
+    color: #878181;
+    font-size: 1rem;
+}
+
+.sun span,
+.sun i {
+    font-size: 4rem;
+}
+
+.temper h3 {
+    font-size: 1.1rem;
+    color: #000;
+    ;
+}
+
+.foot1 {
+    background: #706868;
+    height:23%;
+    width: 100%;
+    color: #fff;
+    padding-top: 5%;
+}
+
+.foot2 {
+    position: relative;
+    bottom: 0;
+    background: #000;
+    height: 50%;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+.bac {
+    background: transparent;
+    padding: 5px;
+}
