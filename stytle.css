@@ -111,10 +111,10 @@ header {
 
 .foot1 {
     background: #706868;
-    height:23%;
+    height:19%;
     width: 100%;
     color: #fff;
-    padding-top: 5%;
+    padding-top: 4%;
 }
 
 .foot2 {
@@ -128,4 +128,13 @@ header {
 .bac {
     background: transparent;
     padding: 5px;
+}
+.floas{
+    position: absolute;
+    background: #0084ff;
+    width: 60px;
+    height: 60px;
+    bottom: 21%;
+    right: 5%;
+    border-radius: 50%;
 }
